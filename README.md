@@ -16,3 +16,11 @@ latexmk thesis -pdfdvi
 ```shell-session
 npm run lint
 ```
+
+# 書き方のルール（esa #9473 より）
+
+- 句読点は「，」「．」
+- 文献の書式は TVCG に従う
+- `@@@` は未確定・要確認のところ（`grep -rn @@@ chapter` で探して潰す）
+- 論点メモ：esa「ゼミ/2026/suimin/論文/卒業演習レポート 目次と論点メモ」（#9473）
+- 一次資料：[theme2026-suimin](https://github.com/vdslab/theme2026-suimin) の `docs/research.md`

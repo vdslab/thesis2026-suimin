@@ -1,36 +1,43 @@
 \documentclass[titlepage,a4paper,12pt]{jsreport}
 \usepackage{amsmath}
 \usepackage[dvipdfmx]{graphicx}
+\usepackage{booktabs}
+\usepackage{subcaption}
+\usepackage{url}
 
 % 卒業演習レポート
+\title{
+    {\small 卒業演習レポート}\\
+    \vspace{\baselineskip}
+    @@@ タイトル
+}
+\author{
+    {\small @@@ 学生証番号}\\
+    @@@ 氏名（min） \\
+    {\small @@@ 学生証番号}\\
+    @@@ 氏名（neru） \\
+    {\small @@@ 学生証番号}\\
+    @@@ 氏名（ju） \\
+    \vspace{\baselineskip} \\
+    {\small 日本大学文理学部情報科学科}\\
+    {\small 指導教員　尾上洋介　教授}\\
+}
+
+% 修士論文
 % \title{
-%     {\small 卒業演習レポート}\\
+%     {\small 修士論文}\\
 %     \vspace{\baselineskip}
-%     タイトル
+%     研究タイトル
 % }
 % \author{
 %     {\small 学生証番号}\\
 %     氏名 \\
 %     \vspace{\baselineskip} \\
-%     {\small 日本大学文理学部情報科学科}\\
-%     {\small 指導教員　尾上洋介　准教授}\\
+%     {\small 日本大学大学院総合基礎科学研究科}\\
+%     {\small 地球情報数理科学専攻　情報科学部門}\\
+%     {\small 指導教員　尾上洋介　教授}\\
 % }
-
-% 修士論文
-\title{
-    {\small 修士論文}\\
-    \vspace{\baselineskip}
-    研究タイトル
-}
-\author{
-    {\small 学生証番号}\\
-    氏名 \\
-    \vspace{\baselineskip} \\
-    {\small 日本大学大学院総合基礎科学研究科}\\
-    {\small 地球情報数理科学専攻　情報科学部門}\\
-    {\small 指導教員　尾上洋介　准教授}\\
-}
-\date{20xx年xx月xx日}
+\date{\today}
 
 \begin{document}
 \maketitle
@@ -52,9 +59,10 @@
 \include{chapter/01.introduction}
 \include{chapter/02.related-work}
 \include{chapter/03.methods}
-\include{chapter/04.results}
-\include{chapter/05.discussion}
-\include{chapter/06.conclusion}
+\include{chapter/04.application}
+\include{chapter/05.results}
+\include{chapter/06.discussion}
+\include{chapter/07.conclusion}
 \include{chapter/99.acknowledgement}
 
 \bibliographystyle{abbrv-doi}

@@ -1,6 +1,242 @@
-@book{munzner2014visualization,
-  title={Visualization analysis and design},
-  author={Munzner, Tamara},
-  year={2014},
-  publisher={CRC press}
+% esa #9470「先行研究・参考文献リスト」と research.md 8章から作った雛形．
+% 書誌情報は引用する前に原典で確認する（書式は TVCG に従う）．
+
+% ---- 背景 ----
+@inproceedings{mcauley2013amateurs,
+  author    = {McAuley, Julian and Leskovec, Jure},
+  title     = {From Amateurs to Connoisseurs: Modeling the Evolution of User Expertise through Online Reviews},
+  booktitle = {Proceedings of the 22nd International Conference on World Wide Web},
+  pages     = {897--908},
+  year      = {2013},
+  doi       = {10.1145/2488388.2488466}
+}
+
+@article{sunarharum2014coffeeflavor,
+  author  = {Sunarharum, Wenny B. and Williams, David J. and Smyth, Heather E.},
+  title   = {Complexity of coffee flavor: A compositional and sensory perspective},
+  journal = {Food Research International},
+  volume  = {62},
+  pages   = {315--325},
+  year    = {2014},
+  doi     = {10.1016/j.foodres.2014.02.030}
+}
+
+% ---- 飲料・食品の風味の可視化 ----
+@inproceedings{kerren2011sensory,
+  author    = {Kerren, Andreas and Prangova, Mimi and Paradis, Carita},
+  title     = {Visualization of Sensory Perception Descriptions},
+  booktitle = {Proceedings of the 15th International Conference on Information Visualisation},
+  pages     = {135--144},
+  year      = {2011},
+  doi       = {10.1109/IV.2011.38}
+}
+
+@incollection{kerren2013wine,
+  author    = {Kerren, Andreas and Kyusakova, Mimi and Paradis, Carita},
+  title     = {From Culture to Text to Interactive Visualization of Wine Reviews},
+  booktitle = {Knowledge Visualization Currents},
+  publisher = {Springer},
+  pages     = {85--110},
+  year      = {2013},
+  doi       = {10.1007/978-1-4471-4303-1_5}
+}
+
+@article{lapointe1994whisky,
+  author  = {Lapointe, Fran{\c{c}}ois-Joseph and Legendre, Pierre},
+  title   = {A Classification of Pure Malt Scotch Whiskies},
+  journal = {Journal of the Royal Statistical Society: Series C (Applied Statistics)},
+  volume  = {43},
+  number  = {1},
+  pages   = {237--257},
+  year    = {1994},
+  doi     = {10.2307/2986124}
+}
+
+@article{wishart2009whisky,
+  author  = {Wishart, David},
+  title   = {The Flavour of Whisky},
+  journal = {Significance},
+  volume  = {6},
+  number  = {1},
+  pages   = {20--26},
+  year    = {2009},
+  doi     = {10.1111/j.1740-9713.2009.00337.x}
+}
+
+@article{miller2021whisky,
+  author  = {Miller, Christopher and Hamilton, Leah and Lahne, Jacob},
+  title   = {Sensory Descriptor Analysis of Whisky Lexicons through the Use of Deep Learning},
+  journal = {Foods},
+  volume  = {10},
+  number  = {7},
+  pages   = {1633},
+  year    = {2021},
+  doi     = {10.3390/foods10071633}
+}
+
+@article{ahn2011flavornetwork,
+  author  = {Ahn, Yong-Yeol and Ahnert, Sebastian E. and Bagrow, James P. and Barab{\'a}si, Albert-L{\'a}szl{\'o}},
+  title   = {Flavor network and the principles of food pairing},
+  journal = {Scientific Reports},
+  volume  = {1},
+  pages   = {196},
+  year    = {2011},
+  doi     = {10.1038/srep00196}
+}
+
+@article{park2021flavorgraph,
+  author  = {Park, Donghyeon and Kim, Keonwoo and Kim, Seoyoon and Spranger, Michael and Kang, Jaewoo},
+  title   = {{FlavorGraph}: a large-scale food-chemical graph for generating food representations and recommending food pairings},
+  journal = {Scientific Reports},
+  volume  = {11},
+  pages   = {1295},
+  year    = {2021},
+  doi     = {10.1038/s41598-020-79422-8}
+}
+
+% ---- フレーバーホイールと官能語彙 ----
+@article{spencer2016flavorwheel,
+  author  = {Spencer, Molly and Sage, Emma and Velez, Martin and Guinard, Jean-Xavier},
+  title   = {Using Single Free Sorting and Multivariate Exploratory Methods to Design a New Coffee Taster's Flavor Wheel},
+  journal = {Journal of Food Science},
+  volume  = {81},
+  number  = {12},
+  pages   = {S2997--S3005},
+  year    = {2016},
+  doi     = {10.1111/1750-3841.13555}
+}
+
+@article{chambers2016lexicon,
+  author  = {Chambers IV, Edgar and Sanchez, Karolina and Phan, Uyen X. T. and Miller, Rhonda and Civille, Gail V. and Di Donfrancesco, Brizio},
+  title   = {Development of a ``living'' lexicon for descriptive sensory analysis of brewed coffee},
+  journal = {Journal of Sensory Studies},
+  volume  = {31},
+  number  = {6},
+  pages   = {465--480},
+  year    = {2016},
+  doi     = {10.1111/joss.12237}
+}
+
+@article{noble1987wheel,
+  author  = {Noble, A. C. and Arnold, R. A. and Buechsenstein, J. and Leach, E. J. and Schmidt, J. O. and Stern, P. M.},
+  title   = {Modification of a Standardized System of Wine Aroma Terminology},
+  journal = {American Journal of Enology and Viticulture},
+  volume  = {38},
+  number  = {2},
+  pages   = {143--146},
+  year    = {1987},
+  doi     = {10.5344/ajev.1987.38.2.143}
+}
+
+% ---- 可視化・統計手法 ----
+@inproceedings{stasko2000sunburst,
+  author    = {Stasko, John and Zhang, Eugene},
+  title     = {Focus+Context Display and Navigation Techniques for Enhancing Radial, Space-Filling Hierarchy Visualizations},
+  booktitle = {Proceedings of the IEEE Symposium on Information Visualization},
+  pages     = {57--65},
+  year      = {2000},
+  doi       = {10.1109/INFVIS.2000.885091}
+}
+
+@article{draper2009radial,
+  author  = {Draper, Geoffrey M. and Livnat, Yarden and Riesenfeld, Richard F.},
+  title   = {A Survey of Radial Methods for Information Visualization},
+  journal = {IEEE Transactions on Visualization and Computer Graphics},
+  volume  = {15},
+  number  = {5},
+  pages   = {759--776},
+  year    = {2009},
+  doi     = {10.1109/TVCG.2009.23}
+}
+
+@inproceedings{correll2018vsup,
+  author    = {Correll, Michael and Moritz, Dominik and Heer, Jeffrey},
+  title     = {Value-Suppressing Uncertainty Palettes},
+  booktitle = {Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems},
+  pages     = {642:1--642:11},
+  year      = {2018},
+  doi       = {10.1145/3173574.3174216}
+}
+
+@article{barjoseph2001olo,
+  author  = {Bar-Joseph, Ziv and Gifford, David K. and Jaakkola, Tommi S.},
+  title   = {Fast optimal leaf ordering for hierarchical clustering},
+  journal = {Bioinformatics},
+  volume  = {17},
+  number  = {suppl\_1},
+  pages   = {S22--S29},
+  year    = {2001},
+  doi     = {10.1093/bioinformatics/17.suppl_1.s22}
+}
+
+@article{behrisch2016reordering,
+  author  = {Behrisch, Michael and Bach, Benjamin and Henry Riche, Nathalie and Schreck, Tobias and Fekete, Jean-Daniel},
+  title   = {Matrix Reordering Methods for Table and Network Visualization},
+  journal = {Computer Graphics Forum},
+  volume  = {35},
+  number  = {3},
+  pages   = {693--716},
+  year    = {2016},
+  doi     = {10.1111/cgf.12935}
+}
+
+@article{galesic2009iconarray,
+  author  = {Galesic, Mirta and Garcia-Retamero, Rocio and Gigerenzer, Gerd},
+  title   = {Using Icon Arrays to Communicate Medical Risks: Overcoming Low Numeracy},
+  journal = {Health Psychology},
+  volume  = {28},
+  number  = {2},
+  pages   = {210--216},
+  year    = {2009},
+  doi     = {10.1037/a0014474}
+}
+
+@inproceedings{kay2016bus,
+  author    = {Kay, Matthew and Kola, Tara and Hullman, Jessica R. and Munson, Sean A.},
+  title     = {When (ish) is My Bus? User-centered Visualizations of Uncertainty in Everyday, Mobile Predictive Systems},
+  booktitle = {Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems},
+  pages     = {5092--5103},
+  year      = {2016},
+  doi       = {10.1145/2858036.2858558}
+}
+
+% ---- research.md 8章にあって #9470 にないもの ----
+@article{wilson1927,
+  author  = {Wilson, Edwin B.},
+  title   = {Probable Inference, the Law of Succession, and Statistical Inference},
+  journal = {Journal of the American Statistical Association},
+  volume  = {22},
+  number  = {158},
+  pages   = {209--212},
+  year    = {1927},
+  doi     = {10.1080/01621459.1927.10502953}
+}
+
+@article{machado2009cvd,
+  author  = {Machado, Gustavo M. and Oliveira, Manuel M. and Fernandes, Leandro A. F.},
+  title   = {A Physiologically-based Model for Simulation of Color Vision Deficiency},
+  journal = {IEEE Transactions on Visualization and Computer Graphics},
+  volume  = {15},
+  number  = {6},
+  pages   = {1291--1298},
+  year    = {2009},
+  doi     = {10.1109/TVCG.2009.113}
+}
+
+@misc{ottosson2020oklab,
+  author       = {Ottosson, Bj{\"o}rn},
+  title        = {A perceptual color space for image processing},
+  howpublished = {\url{https://bottosson.github.io/posts/oklab/}},
+  year         = {2020}
+}
+
+@article{harrower2003colorbrewer,
+  author  = {Harrower, Mark and Brewer, Cynthia A.},
+  title   = {{ColorBrewer.org}: An Online Tool for Selecting Colour Schemes for Maps},
+  journal = {The Cartographic Journal},
+  volume  = {40},
+  number  = {1},
+  pages   = {27--37},
+  year    = {2003},
+  doi     = {10.1179/000870403235002042}
 }
