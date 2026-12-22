@@ -1,6 +1,10 @@
 {
-  "plugins": ["latex2e"],
-  "filters": {},
+  "plugins": [
+    "latex2e"
+  ],
+  "filters": {
+    "comments": true
+  },
   "rules": {
     "preset-japanese": true
   }

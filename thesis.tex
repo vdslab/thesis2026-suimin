@@ -5,19 +5,22 @@
 \usepackage{subcaption}
 \usepackage{url}
 
+% 図ができるまでの仮置き（図を入れたら \includegraphics に置き換える）
+\newcommand{\figplaceholder}[1]{\fbox{\parbox[c][5cm][c]{0.8\linewidth}{\centering @@@ 図：#1}}}
+
 % 卒業演習レポート
 \title{
     {\small 卒業演習レポート}\\
     \vspace{\baselineskip}
-    @@@ タイトル
+    味の階層と産地・焙煎度の関連を可視化する\\コーヒー豆選びの支援システム % @@@ 仮のタイトル
 }
 \author{
-    {\small @@@ 学生証番号}\\
-    @@@ 氏名（min） \\
-    {\small @@@ 学生証番号}\\
-    @@@ 氏名（neru） \\
-    {\small @@@ 学生証番号}\\
-    @@@ 氏名（ju） \\
+    {\small 5422053}\\
+    原田大輔 \\
+    {\small 5423041}\\
+    長谷川絢南 \\
+    {\small 5423054}\\
+    坂口琴美 \\
     \vspace{\baselineskip} \\
     {\small 日本大学文理学部情報科学科}\\
     {\small 指導教員　尾上洋介　教授}\\

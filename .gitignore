@@ -302,3 +302,5 @@ TSWLatexianTemp*
 
 
 node_modules
+# 図の撮影スクリプトの出力
+scripts/capture-figs/out/
